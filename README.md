@@ -137,16 +137,4 @@ The two tables are related on `Date`, enabling consistent year/month-level filte
 - [ ] Add moving-average / trend indicators
 - [ ] Automate refresh via Power BI Service
 
----
 
-## 👤 Author
-
-**[Your Name]**
-Data Analyst
-📧 [your.email@example.com] · 🔗 [LinkedIn](#) · 🔗 [Portfolio](#)
-
----
-
-## 📄 License
-
-This project is for educational/portfolio purposes. Stock data © respective data provider.
